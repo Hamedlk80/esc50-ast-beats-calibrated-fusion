@@ -1,0 +1,4 @@
+# Preserve the original experiment bytes on all operating systems.
+/results/** -text
+/protocol.json -text
+/SHA256SUMS text eol=lf
