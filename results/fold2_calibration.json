@@ -1,0 +1,11 @@
+{
+  "fold": 2,
+  "ast_C": 0.01,
+  "T_ast": 0.5217588257566544,
+  "T_beats4": 0.8121566541076229,
+  "best_epoch4": 5,
+  "best_epoch6": 3,
+  "calibrated_accuracy": 0.9875,
+  "beats6_accuracy": 0.975,
+  "final_accuracy": 0.9875
+}
