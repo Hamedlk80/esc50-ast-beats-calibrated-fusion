@@ -1,0 +1,24 @@
+{
+  "signature": "c2a8666a8ce93450d121",
+  "protocol": {
+    "seed": 42,
+    "max_epochs": 12,
+    "patience": 4,
+    "lr_head": 0.0003,
+    "lr_backbone": 1e-05,
+    "wd": 0.01,
+    "branches": {
+      "last4": [
+        4,
+        4
+      ],
+      "last6": [
+        8,
+        1
+      ]
+    },
+    "ast": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "pretrained_beats_sha256": "d43cbfad4d7b56381c061d7a24774f908d4d94c72961f6eb1d9090ff18cd8d34",
+    "dataset_filenames_sha256": "74efebd4c673e4acd22cf335f7a6e77b868b2247a9613c774bf9203f162519dd"
+  }
+}
