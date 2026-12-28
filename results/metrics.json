@@ -1,7 +1,0 @@
-{
-  "accuracy": 0.974,
-  "macro_f1": 0.9739405931407472,
-  "correct": 1948,
-  "total": 2000,
-  "note": "Validation-based 5-fold experiment; not an independent test result."
-}
