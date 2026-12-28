@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this implementation or its recorded results, please cite this software."
+type: software
+title: "Environmental Sound Classification on ESC-50 Using Calibrated Fusion of AST and Partially Fine-Tuned BEATs Models"
+authors:
+  - given-names: "Mohammadali"
+    family-names: "Lotfikooshali"
+keywords:
+  - environmental sound classification
+  - ESC-50
+  - audio spectrogram transformer
+  - BEATs
+  - probability calibration
+  - partial fine-tuning

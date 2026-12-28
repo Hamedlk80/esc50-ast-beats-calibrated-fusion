@@ -1,0 +1,14 @@
+# Install a compatible CUDA build of PyTorch and matching torchaudio first.
+# These are setup dependencies, not an exact lockfile of the original run.
+-r requirements.txt
+torch
+torchaudio
+scipy
+soundfile
+librosa>=0.10
+tqdm
+joblib
+transformers==4.44.2
+huggingface_hub
+einops
+gradio

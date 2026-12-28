@@ -1,0 +1,6 @@
+# For Section 6.1 only. The verification script uses the standard library.
+jupyterlab
+numpy
+pandas
+matplotlib>=3.5
+scikit-learn
