@@ -112,7 +112,7 @@ Rows represent true classes and columns represent predictions. Axis indices foll
 </details>
 
 <details>
-<summary>Figure 5 · F1 scores for the first ten classes alphabetically</summary>
+<summary>Supplementary plot · F1 scores for the first ten classes alphabetically</summary>
 
 The chart uses the first ten class rows in the report. Seven reached 100% F1. Airplane scored 89.2%, with 37 true positives, 6 false positives and 3 false negatives.
 
